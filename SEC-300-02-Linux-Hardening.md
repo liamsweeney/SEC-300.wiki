@@ -13,3 +13,13 @@ In the next screenshot you can see me block the IP address 10.0.5.150 using the 
 ![](https://user-images.githubusercontent.com/47860561/127908539-87fe490f-372c-46c4-985a-62692d498c60.png)
 
 ## Installing Logwatch
+
+Using the below commands I create my directory for Logwatch for my installation, and copy over my Logwatch files:
+
+![](https://user-images.githubusercontent.com/47860561/127909584-9dc6d468-9565-4acd-bbac-25a703434e8d.png)
+
+The image underneath shows what my configuration file for Logwatch looks like, with the mailing address for the logs highlighted in yellow:
+
+![](https://user-images.githubusercontent.com/47860561/127915620-9696f936-8ef6-4b62-b58b-d8bf7c6151cf.png)
+
+
