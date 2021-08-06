@@ -22,4 +22,26 @@ The image underneath shows what my configuration file for Logwatch looks like, w
 
 ![](https://user-images.githubusercontent.com/47860561/127915620-9696f936-8ef6-4b62-b58b-d8bf7c6151cf.png)
 
+## Installing fail2ban
+
+The below images show the commands I used to install and configure the fail2ban service:
+
+![](https://user-images.githubusercontent.com/47860561/127911298-b8f9092d-e499-4486-bb9f-ed19c93cc895.png)
+
+![](https://user-images.githubusercontent.com/47860561/127913674-93327e54-3e86-48d5-88b4-fa332460bdb0.png)
+
+The below screenshot shows a configuration file with the ban timer and a whitelisted IP:
+
+![](https://user-images.githubusercontent.com/47860561/127913930-9d92d21e-338c-4aab-bebf-b6ad0e67ea56.png)
+
+## Adding New Users and Editing the Sudoers File
+
+Using the Useradd command I added the three users show below:
+
+![](https://user-images.githubusercontent.com/47860561/128530703-35423f62-9952-4a8b-83f3-dddd32885527.png) 
+
+Then by using nano, I changed my /etc/sudoers file to look like the image below:
+
+![](https://user-images.githubusercontent.com/47860561/128546198-869b94d9-2c19-49fb-baf8-9b7d5df61903.png)
+
 
