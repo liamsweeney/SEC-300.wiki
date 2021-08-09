@@ -14,6 +14,8 @@ In the next screenshot you can see me block the IP address 10.0.5.150 using the 
 
 ## Installing Logwatch
 
+Logwatch is a program that a system security admin can use to monitor the actions taken on their systems to make sure that everything security control is working properly, and that no user is doing something they shouldn't be.
+
 Using the below commands I create my directory for Logwatch for my installation, and copy over my Logwatch files:
 
 ![](https://user-images.githubusercontent.com/47860561/127909584-9dc6d468-9565-4acd-bbac-25a703434e8d.png)
@@ -42,6 +44,10 @@ Using the Useradd command I added the three users show below:
 
 Then by using nano, I changed my /etc/sudoers file to look like the image below:
 
-![](https://user-images.githubusercontent.com/47860561/128546198-869b94d9-2c19-49fb-baf8-9b7d5df61903.png)
+![](https://user-images.githubusercontent.com/47860561/128768852-eed3775e-55e0-47b0-8fc6-0588f822e0f1.png)
 
+## Logwatch Output
 
+After configuring my alias and testing them out with my users I can look at the output of the logwatch command, to see the interactions on the server as show below:
+
+![](https://user-images.githubusercontent.com/47860561/128768726-42894f96-dc55-4962-9618-b7ad66cd9073.png)
