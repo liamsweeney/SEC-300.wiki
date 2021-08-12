@@ -13,5 +13,17 @@ The next image displays what the settings that I configured for the windows Audi
 
 ![](https://user-images.githubusercontent.com/47860561/129231617-0c37026b-1471-44e3-b105-3c35d8849714.png)  
 
+## Hiding Administrator and Creating a Banner
+
+The images shown below show the settings that were changed in the local policies section of the utility. The first image displays the names of the administrator and guest users changed to go along with the system naming protocol while also obfuscating their purpose, helping to prevent brute force attacks on the system:
+
+![](https://user-images.githubusercontent.com/47860561/129240335-56bac43a-d998-4fe9-9eac-48a9432294db.png)
+
+The second image displays the settings utilized to initiate a banner to pop up before a user can sign on to the system, with the third image being the banner itself:
+
+![](https://user-images.githubusercontent.com/47860561/129240826-e087361b-fdcc-4736-8efd-8e6777948e3a.png)
+
+![](https://user-images.githubusercontent.com/47860561/129241154-df74e162-77df-4c38-9ad8-9528f37f3707.png)
+
 
   
