@@ -43,5 +43,5 @@ The next image shows an untrusted application being blocked from saving a .txt f
 ![](https://user-images.githubusercontent.com/47860561/130285632-19a8b3b1-d66d-43ab-b70e-231128bd4fb3.png)
 
 The final image shows the same program as above "BabelPad.exe" being added as a trusted application in the Controlled folder access tab:
-![](https://user-images.githubusercontent.com/47860561/130285632-19a8b3b1-d66d-43ab-b70e-231128bd4fb3.png)
+![](https://user-images.githubusercontent.com/47860561/130285696-a5e5cdbb-b770-49e3-9bc1-96087efaf92c.png)
   
