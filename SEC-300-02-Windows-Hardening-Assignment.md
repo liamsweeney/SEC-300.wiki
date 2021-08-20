@@ -25,5 +25,22 @@ The second image displays the settings utilized to initiate a banner to pop up b
 
 ![](https://user-images.githubusercontent.com/47860561/129241154-df74e162-77df-4c38-9ad8-9528f37f3707.png)
 
+## Securing the System Against Ransomware with Windows Defender
 
+By going to the bottom left Windows system search bar I typed in "Windows Defender" and was taken to the Windows Defender page where I was able to access the settings so that they could be changed to secure the system better against attack. The following images show the various settings that I enabled in the Virus & threat protection tab of the Windows Defender settings. 
+
+The first image below shows the Automatic sample submission setting turned off, so as not to accidentally send private information to Microsoft:
+![](https://user-images.githubusercontent.com/47860561/130281925-52356cb7-0a59-4854-9244-c3a3bda8669a.png)
+
+The next image shows the Controlled folder access setting turned on in the Ransomware protection tab:
+![](https://user-images.githubusercontent.com/47860561/130282130-fab80a39-2e6a-4605-91c1-026f00ae94d3.png) 
+
+The following image shows a simulated ransomware attack being blocked by Windows Defender:
+![](https://user-images.githubusercontent.com/47860561/130284408-703f58d0-d13a-4974-b0d8-b88990bc1940.png)
+
+The next image shows an untrusted application being blocked from saving a .txt file on the system:
+![](https://user-images.githubusercontent.com/47860561/130285632-19a8b3b1-d66d-43ab-b70e-231128bd4fb3.png)
+
+The final image shows the same program as above "BabelPad.exe" being added as a trusted application in the Controlled folder access tab:
+![](https://user-images.githubusercontent.com/47860561/130285632-19a8b3b1-d66d-43ab-b70e-231128bd4fb3.png)
   
