@@ -30,6 +30,7 @@ The second image displays the settings utilized to initiate a banner to pop up b
 By going to the bottom left Windows system search bar I typed in "Windows Defender" and was taken to the Windows Defender page where I was able to access the settings so that they could be changed to secure the system better against attack. The following images show the various settings that I enabled in the Virus & threat protection tab of the Windows Defender settings. 
 
 The first image below shows the Automatic sample submission setting turned off, so as not to accidentally send private information to Microsoft:
+
 ![](https://user-images.githubusercontent.com/47860561/130281925-52356cb7-0a59-4854-9244-c3a3bda8669a.png)
 
 The next image shows the Controlled folder access setting turned on in the Ransomware protection tab:
