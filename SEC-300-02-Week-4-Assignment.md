@@ -22,3 +22,24 @@ The following image shows an administrator cmd prompt with the command to set th
 
 ![](https://user-images.githubusercontent.com/47860561/130292902-5812aba3-8e1e-4d02-8b27-4e6509e14ce3.png)
 
+Once the above steps have been taken, the AppLocker Properties can be changed to enforce the rules on the system as show in the screenshot below:
+
+![](https://user-images.githubusercontent.com/47860561/130305915-b10ecb5e-a4aa-41d0-8deb-c4ffeea7951d.png)
+
+The following setting can be changed after a system restart to allow users to access windows and use signed package applications: 
+
+![](https://user-images.githubusercontent.com/47860561/130304460-d3842b6c-aeac-449d-8a60-023436d1dd7c.png)
+
+With the below command I created a new user to test the new rules on:
+
+![](https://user-images.githubusercontent.com/47860561/130304621-4c33246c-c766-4802-99f2-cbf639f3d8e8.png)
+
+The below image shows the executable rule that I set with it's path where the users are allowed to download and run programs:
+
+![](https://user-images.githubusercontent.com/47860561/130305691-2bfe1dfe-32da-4717-b141-c0c0af7af305.png)
+
+
+
+
+
+
