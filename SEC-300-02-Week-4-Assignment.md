@@ -38,6 +38,9 @@ The below image shows the executable rule that I set with it's path where the us
 
 ![](https://user-images.githubusercontent.com/47860561/130305691-2bfe1dfe-32da-4717-b141-c0c0af7af305.png)
 
+## Hardships with the Assignment
+
+Despite having the rules set and the system restarted my newuser was still able to install and run programs outside of the assigned path. Despite not being part of the Admin group my newuser was able to get around the security settings in place. There was also a noticeable lack of logs generated from the system.
 
 
 
